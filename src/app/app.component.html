@@ -1,0 +1,89 @@
+<div class="page-wrapper">
+  <header class="hero">
+    <div class="hero-content">
+      <div class="satellite-icon">&#128752;</div>
+      <h1 class="hero-title">{{ title }}</h1>
+      <p class="hero-subtitle">About the Topic of Our Project</p>
+    </div>
+  </header>
+  <main class="content">
+
+    <section class="card">
+      <h2><span class="icon">&#127757;</span> What is a Satellite?</h2>
+      <p>
+        A satellite is an object that moves around a planet in a fixed path called an <strong>orbit</strong>.
+        There are two types of satellites &mdash; <strong>natural satellites</strong> and <strong>artificial satellites</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="icon">&#127765;</span> Natural Satellites</h2>
+      <p>
+        The best example of a natural satellite is the <strong>Moon</strong>, which revolves around the Earth.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="icon">&#128640;</span> Artificial Satellites</h2>
+      <p>
+        Artificial satellites are man-made objects launched into space to perform specific functions.
+        These satellites are sent into space using <strong>rockets</strong>. The first artificial satellite
+        in the world was <strong>Sputnik 1</strong>, launched by the Soviet Union in <strong>1957</strong>.
+      </p>
+    </section>
+
+    <section class="card india-card">
+      <h2><span class="icon">&#127470;&#127475;</span> India &amp; Satellites</h2>
+      <p>
+        In India, satellites are developed and launched by
+        <strong>Indian Space Research Organisation (ISRO)</strong>.
+        India launched its first satellite <strong>Aryabhata</strong> in <strong>1975</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="icon">&#128161;</span> Why Are Satellites Important?</h2>
+      <p>Satellites are very important in our daily life. They help in:</p>
+      <ul class="uses-list">
+        <li *ngFor="let use of uses"><span class="bullet">&#9670;</span> {{ use }}</li>
+      </ul>
+      <p class="example-text">
+        For example, satellites help meteorologists predict <strong>cyclones and rainfall</strong>.
+        GPS satellites help us find locations through <strong>Google Maps</strong>.
+      </p>
+    </section>
+
+    <section class="card types-card">
+      <h2><span class="icon">&#128225;</span> Types of Satellites</h2>
+      <div class="types-grid">
+        <div class="type-badge">&#128752; Communication Satellites</div>
+        <div class="type-badge">&#127782; Weather Satellites</div>
+        <div class="type-badge">&#128506; Navigation Satellites</div>
+        <div class="type-badge">&#128301; Scientific Satellites</div>
+      </div>
+    </section>
+
+    <section class="card conclusion-card">
+      <h2><span class="icon">&#9989;</span> Conclusion</h2>
+      <p>
+        Satellites play a very important role in modern life. Without satellites,
+        <strong>communication and global connectivity</strong> would not be possible.
+      </p>
+    </section>
+
+    <section class="card members-card">
+      <h2><span class="icon">&#127942;</span> Project Members</h2>
+      <p class="house-tag">&#10022; Emerald House &#10022;</p>
+      <div class="members-grid">
+        <div class="member-card" *ngFor="let member of members">
+          <div class="member-avatar">{{ member.split(' ')[0][0] }}{{ member.split(' ')[1][0] }}</div>
+          <span class="member-name">{{ member }}</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <p>&#128752; Satellites Project &nbsp;|&nbsp; Emerald House &nbsp;|&nbsp; 2026</p>
+  </footer>
+</div>
